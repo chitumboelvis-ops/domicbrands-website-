@@ -1,0 +1,34 @@
+[
+  {
+    "id": "watch-1",
+    "name": "Stainless Steel Bracelet",
+    "referenceImage": "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?q=80&w=800",
+    "engraveImage": "https://images.unsplash.com/photo-1549972332-9447a16db874?q=80&w=800",
+    "category": "bracelets",
+    "price": "K2,200"
+  },
+  {
+    "id": "necklace-1",
+    "name": "Infinite Metal Chain",
+    "referenceImage": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=800",
+    "engraveImage": "https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?q=80&w=800",
+    "category": "necklaces",
+    "price": "K3,000"
+  },
+  {
+    "id": "belt-1",
+    "name": "Artisan Leather Belt",
+    "referenceImage": "https://images.unsplash.com/photo-1624222247344-550fb8ecf75d?q=80&w=800",
+    "engraveImage": "https://images.unsplash.com/photo-1444362402103-608035d87635?q=80&w=800",
+    "category": "wallets",
+    "price": "K1,600"
+  },
+  {
+    "id": "wallet-1",
+    "name": "Artisan Leather Wallet",
+    "referenceImage": "https://images.unsplash.com/photo-1627123430984-70519aa91f8b?q=80&w=800",
+    "engraveImage": "https://images.unsplash.com/photo-1444362402103-608035d87635?q=80&w=800",
+    "category": "wallets",
+    "price": "K1,100"
+  }
+]
